@@ -1,0 +1,27 @@
+{
+  "dataset_name": "11_top_asi_monuments_2024_25.csv",
+  "file_size_bytes": 4520,
+  "records": 20,
+  "columns": ["visitor_category", "rank", "monument", "visitors", "share_within_category_pct", "period", "source_table", "source", "source_note"],
+  "data_types": ["character", "numeric", "character", "numeric", "numeric", "character", "character", "character", "character"],
+  "column_mappings": ["visitor_demographic_segment", "monument_popularity_rank", "heritage_monument_name", "monument_visitors_count", "monument_visitation_share"],
+  "validation": {
+    "filename": "11_top_asi_monuments_2024_25.csv",
+    "validation_status": "valid",
+    "record_count": 20,
+    "column_count": 9,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "2024-25 to 2024-25",
+    "format_type": "financial_year_range",
+    "source_table": "Table 4.2.2",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Top 10 listed monuments per visitor category; share is as stated in source table.",
+    "measurement_unit": "Counts / Native Units",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:17Z"
+  }
+}

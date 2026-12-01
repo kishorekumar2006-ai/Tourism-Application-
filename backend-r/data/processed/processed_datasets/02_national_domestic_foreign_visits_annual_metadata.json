@@ -1,0 +1,27 @@
+{
+  "dataset_name": "02_national_domestic_foreign_visits_annual.csv",
+  "file_size_bytes": 3907,
+  "records": 16,
+  "columns": ["year", "domestic_tourist_visits", "foreign_tourist_visits", "domestic_visits_growth_pct", "foreign_visits_growth_pct", "source_table", "source", "source_note"],
+  "data_types": ["numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["calendar_year", "domestic_tourist_visits_count_dtv", "foreign_tourist_visits_count_ftv", "dtv_annual_growth_rate", "ftv_annual_growth_rate"],
+  "validation": {
+    "filename": "02_national_domestic_foreign_visits_annual.csv",
+    "validation_status": "valid",
+    "record_count": 16,
+    "column_count": 8,
+    "missing_values_count": 2,
+    "duplicate_count": 0,
+    "temporal_coverage": "1991 - 2024",
+    "format_type": "annual_calendar_year",
+    "source_table": "Table 4.1.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "National total visits; counts are visits, not unique persons. 2023 is marked revised in the source table.",
+    "measurement_unit": "Counts / Native Units",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

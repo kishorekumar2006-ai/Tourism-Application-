@@ -1,0 +1,27 @@
+{
+  "dataset_name": "05_top_source_countries_fta_2019_2023_2024.csv",
+  "file_size_bytes": 8456,
+  "records": 45,
+  "columns": ["year", "rank", "source_country", "foreign_tourist_arrivals", "share_of_total_fta_pct", "source_table", "source", "source_note"],
+  "data_types": ["numeric", "numeric", "character", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["observation_year", "nationality_rank", "origin_country_name", "inbound_visitor_count", "source_country_market_share"],
+  "validation": {
+    "filename": "05_top_source_countries_fta_2019_2023_2024.csv",
+    "validation_status": "valid",
+    "record_count": 45,
+    "column_count": 8,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "2019 - 2024",
+    "format_type": "annual_calendar_year",
+    "source_table": "Table 2.1.3",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Top 15 countries only; not a complete nationality distribution.",
+    "measurement_unit": "Counts / Native Units",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

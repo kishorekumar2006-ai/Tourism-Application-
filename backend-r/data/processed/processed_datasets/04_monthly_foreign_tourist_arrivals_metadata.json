@@ -1,0 +1,27 @@
+{
+  "dataset_name": "04_monthly_foreign_tourist_arrivals.csv",
+  "file_size_bytes": 3075,
+  "records": 12,
+  "columns": ["month", "foreign_tourist_arrivals_2019", "foreign_tourist_arrivals_2023", "foreign_tourist_arrivals_2024", "growth_2024_vs_2019_pct", "growth_2024_vs_2023_pct", "share_of_2024_annual_arrivals_pct", "source_table", "source", "source_note"],
+  "data_types": ["character", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["calendar_month_name", "fta_pre_pandemic_baseline_2019", "fta_recovery_year_2023", "fta_current_year_2024", "seasonality_share_of_annual_arrivals"],
+  "validation": {
+    "filename": "04_monthly_foreign_tourist_arrivals.csv",
+    "validation_status": "valid",
+    "record_count": 12,
+    "column_count": 10,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "12 Months (Jan - Dec)",
+    "format_type": "monthly_seasonal",
+    "source_table": "Table 2.2.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Counts are monthly foreign tourist arrivals (FTAs), not state-level foreign tourist visits (FTVs).",
+    "measurement_unit": "Counts / Native Units",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

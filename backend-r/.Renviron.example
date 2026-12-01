@@ -1,0 +1,21 @@
+# ==============================================================================
+# TourismR Analytics Platform - Environment Configuration Example
+# File: backend-r/.Renviron.example
+# ==============================================================================
+# Copy this file to `backend-r/.Renviron` and insert your personal API keys.
+# NEVER commit `backend-r/.Renviron` containing real credentials to Git.
+#
+# Note: Open-Meteo Weather API and World Bank Indicators API do NOT require keys.
+# ==============================================================================
+
+# 1. India Air Quality API - XKDR Forum (Bearer Token)
+# Register at: https://airquality.xkdr.org/
+AQI_API_KEY=
+
+# 2. Open Government Data (data.gov.in) API Key
+# Register and generate key at: https://www.data.gov.in/
+DATA_GOV_IN_API_KEY=
+
+# 3. data.gov.in Resource UUID (Optional override)
+# Example active verified CPCB AQI resource: 3b01bcb8-0b14-4abf-b6f2-c1bfd384ba69
+DATA_GOV_IN_RESOURCE_ID=

@@ -1,0 +1,27 @@
+{
+  "dataset_name": "09_tourism_employment.csv",
+  "file_size_bytes": 2104,
+  "records": 7,
+  "columns": ["period", "source_table", "source", "source_note", "total_employment_economy_million", "tourism_direct_employment_million", "tourism_direct_employment_share_pct", "tourism_direct_indirect_employment_million", "tourism_direct_indirect_employment_share_pct"],
+  "data_types": ["character", "character", "character", "character", "numeric", "numeric", "numeric", "numeric", "numeric"],
+  "column_mappings": ["financial_year_period", "workforce_national_economy_million", "tourism_direct_jobs_million", "tourism_total_employment_share_sdg8"],
+  "validation": {
+    "filename": "09_tourism_employment.csv",
+    "validation_status": "valid",
+    "record_count": 7,
+    "column_count": 9,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "Third TSA 2015-16 to 2023-24 P",
+    "format_type": "financial_year_range",
+    "source_table": "Table 7.4.2",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "R = Revised; P = Provisional. Employment figures are in millions; TSA = Tourism Satellite Account; PLFS = Periodic Labour Force Survey.",
+    "measurement_unit": "Million (Persons/Visits)",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:17Z"
+  }
+}

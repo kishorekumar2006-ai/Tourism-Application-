@@ -1,0 +1,27 @@
+{
+  "dataset_name": "01_national_inbound_tourism_annual.csv",
+  "file_size_bytes": 3912,
+  "records": 17,
+  "columns": ["year", "foreign_tourist_arrivals_million", "fta_growth_pct", "nri_arrivals_million", "nri_growth_pct", "international_tourist_arrivals_million", "ita_growth_pct", "source_table", "source", "source_note"],
+  "data_types": ["numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["calendar_year", "foreign_tourist_arrivals_count_million", "fta_annual_growth_rate", "non_resident_indian_arrivals_million", "international_tourist_arrivals_total_million"],
+  "validation": {
+    "filename": "01_national_inbound_tourism_annual.csv",
+    "validation_status": "valid",
+    "record_count": 17,
+    "column_count": 10,
+    "missing_values_count": 26,
+    "duplicate_count": 0,
+    "temporal_coverage": "1981 - 2024",
+    "format_type": "annual_calendar_year",
+    "source_table": "Table 2.1.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Values are in millions; NRI/ITA series not reported in this table for earlier years where blank.",
+    "measurement_unit": "Million (Persons/Visits)",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": "Columns with >30% NAs (historically unrecorded / non-split): nri_arrivals_million, nri_growth_pct, international_tourist_arrivals_million, ita_growth_pct",
+    "validated_at": "2026-11-19T12:51:15Z"
+  }
+}

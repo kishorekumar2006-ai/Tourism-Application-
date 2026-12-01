@@ -1,0 +1,27 @@
+{
+  "dataset_name": "03_state_ut_visits_2023_2024.csv",
+  "file_size_bytes": 10568,
+  "records": 36,
+  "columns": ["state_ut", "region", "domestic_visits_2023_million", "foreign_visits_2023_million", "domestic_visits_2024_million", "foreign_visits_2024_million", "domestic_visits_growth_2024_pct", "foreign_visits_growth_2024_pct", "domestic_share_2024_pct", "foreign_share_2024_pct", "source_marker_or_note", "source_table", "source", "source_note"],
+  "data_types": ["character", "character", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character", "character"],
+  "column_mappings": ["destination_state_or_union_territory", "geographic_region_india", "domestic_visits_2023_m", "foreign_visits_2023_m", "domestic_visits_2024_m", "foreign_visits_2024_m", "domestic_market_share_2024", "foreign_market_share_2024"],
+  "validation": {
+    "filename": "03_state_ut_visits_2023_2024.csv",
+    "validation_status": "valid",
+    "record_count": 36,
+    "column_count": 14,
+    "missing_values_count": 28,
+    "duplicate_count": 0,
+    "temporal_coverage": "N/A",
+    "format_type": "non_temporal",
+    "source_table": "Table 4.1.2",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Values are in millions. * 2024 figures estimated by applying all-India 2024/23 growth to 2023 data. # 2023 figures revised.",
+    "measurement_unit": "Million (Persons/Visits)",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": "Columns with >30% NAs (historically unrecorded / non-split): source_marker_or_note",
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

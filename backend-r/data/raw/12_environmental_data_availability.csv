@@ -1,0 +1,5 @@
+﻿indicator,unit,status,next_step,do_not
+tourism_energy_consumption,not specified,not_available_in_compendium,Acquire a separate authoritative tourism/hospitality energy dataset or transparently collect measured facility data.,Do not fill with synthetic values or infer from visitor counts.
+tourism_water_use,not specified,not_available_in_compendium,Acquire a separate authoritative water-use dataset or transparently collect measured facility data.,Do not fill with synthetic values or infer from visitor counts.
+tourism_waste_generation,not specified,not_available_in_compendium,Acquire a separate authoritative waste dataset or transparently collect measured facility data.,Do not fill with synthetic values or infer from visitor counts.
+tourism_carbon_emissions,not specified,not_available_in_compendium,Acquire an official emissions inventory or apply a documented emissions-factor methodology to measured activity data.,Do not claim the compendium reports tourism-specific carbon emissions.

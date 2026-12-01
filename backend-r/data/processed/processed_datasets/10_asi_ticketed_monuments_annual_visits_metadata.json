@@ -1,0 +1,27 @@
+{
+  "dataset_name": "10_asi_ticketed_monuments_annual_visits.csv",
+  "file_size_bytes": 8392,
+  "records": 30,
+  "columns": ["period", "number_of_monuments_covered", "domestic_visitors", "foreign_visitors", "total_visitors", "source_table", "source", "source_note"],
+  "data_types": ["character", "numeric", "numeric", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["historical_or_fiscal_year_period", "centrally_protected_monument_count", "heritage_domestic_visitors", "heritage_foreign_visitors", "heritage_total_visitors"],
+  "validation": {
+    "filename": "10_asi_ticketed_monuments_annual_visits.csv",
+    "validation_status": "valid",
+    "record_count": 30,
+    "column_count": 8,
+    "missing_values_count": 12,
+    "duplicate_count": 0,
+    "temporal_coverage": "1996 to 2024-25",
+    "format_type": "financial_year_range",
+    "source_table": "Table 4.2.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "ASI ticketed centrally protected monuments. 1996–2001 domestic/foreign split not reported in this table. Keep 2016 and 2016-17* as distinct periods.",
+    "measurement_unit": "Counts / Native Units",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:17Z"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "dataset_name": "07_monthly_foreign_exchange_earnings.csv",
+  "file_size_bytes": 2625,
+  "records": 13,
+  "columns": ["month", "fee_inr_crore_2019", "fee_inr_crore_2023", "fee_inr_crore_2024", "growth_2024_vs_2019_pct", "growth_2024_vs_2023_pct", "share_of_2024_annual_fee_pct", "row_type", "source_table", "source", "source_note"],
+  "data_types": ["character", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character", "character"],
+  "column_mappings": ["calendar_month_name", "fee_inr_crore_2019", "fee_inr_crore_2023", "fee_inr_crore_2024", "record_aggregation_level"],
+  "validation": {
+    "filename": "07_monthly_foreign_exchange_earnings.csv",
+    "validation_status": "valid",
+    "record_count": 13,
+    "column_count": 11,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "12 Months (Jan - Dec)",
+    "format_type": "monthly_seasonal",
+    "source_table": "Table 2.9.2",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "Foreign exchange earnings (FEE) in INR crore.",
+    "measurement_unit": "INR Crore",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

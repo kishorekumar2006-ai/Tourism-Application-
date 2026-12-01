@@ -1,0 +1,14 @@
+﻿month,fee_inr_crore_2019,fee_inr_crore_2023,fee_inr_crore_2024,growth_2024_vs_2019_pct,growth_2024_vs_2023_pct,share_of_2024_annual_fee_pct,row_type,source_table,source,source_note
+January,18672,23729,27928,49.57,17.65,9.53,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+February,18327,23790,29370,60.26,25.41,10.02,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+March,16440,21957,25407,54.54,20.0,8.67,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+April,17693,17252,20451,15.59,18.77,6.98,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+May,14050,17041,18915,34.63,10.18,6.45,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+June,16592,18409,21969,32.41,15.5,7.5,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+July,18577,22970,23767,27.94,4.11,8.11,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+August,18184,19397,19651,8.07,1.3,6.71,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+September,17064,19478,20540,20.37,4.48,7.01,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+October,17623,23679,24856,41.04,4.36,8.48,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+November,20372,26991,28808,41.41,5.8,9.83,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+December,22873,31352,31371,37.15,0.01,10.71,month,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Foreign exchange earnings (FEE) in INR crore.
+TOTAL,216467,266045,293033,35.37,10.14,100.0,total,Table 2.9.2,"India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",Annual total; exclude row_type=total when plotting monthly distribution.

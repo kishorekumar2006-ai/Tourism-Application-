@@ -1,0 +1,27 @@
+{
+  "dataset_name": "06_foreign_exchange_earnings_annual.csv",
+  "file_size_bytes": 5145,
+  "records": 16,
+  "columns": ["year", "foreign_exchange_earnings_inr_crore", "fee_growth_inr_pct", "foreign_exchange_earnings_usd_million", "fee_growth_usd_pct", "source_table", "source", "source_note"],
+  "data_types": ["numeric", "numeric", "numeric", "numeric", "numeric", "character", "character", "character"],
+  "column_mappings": ["calendar_year", "fee_inr_crore", "fee_usd_million"],
+  "validation": {
+    "filename": "06_foreign_exchange_earnings_annual.csv",
+    "validation_status": "valid",
+    "record_count": 16,
+    "column_count": 8,
+    "missing_values_count": 2,
+    "duplicate_count": 0,
+    "temporal_coverage": "1991 - 2024",
+    "format_type": "annual_calendar_year",
+    "source_table": "Table 2.9.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "2024 marked as revised estimate in source. 2021 USD million figure normalized to 8651 from the PDF text layer rendering \"86,51\"; verify against original table if strict audit is required.",
+    "measurement_unit": "Million (Persons/Visits)",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:16Z"
+  }
+}

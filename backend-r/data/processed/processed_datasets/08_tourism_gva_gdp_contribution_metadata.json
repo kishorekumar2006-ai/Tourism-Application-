@@ -1,0 +1,27 @@
+{
+  "dataset_name": "08_tourism_gva_gdp_contribution.csv",
+  "file_size_bytes": 2075,
+  "records": 7,
+  "columns": ["period", "source_table", "source", "source_note", "total_gva_inr_crore", "total_gdp_inr_crore", "tourism_direct_gva_inr_crore", "tourism_direct_gdp_inr_crore", "tourism_direct_gva_share_pct", "tourism_direct_gdp_share_pct", "tourism_direct_indirect_gva_share_pct", "tourism_direct_indirect_gdp_share_pct", "gva_gdp_multiplier"],
+  "data_types": ["character", "character", "character", "character", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric", "numeric"],
+  "column_mappings": ["financial_year_period", "national_economy_gva", "national_economy_gdp", "direct_tourism_gdp_share_sdg8", "economic_multiplier_ratio"],
+  "validation": {
+    "filename": "08_tourism_gva_gdp_contribution.csv",
+    "validation_status": "valid",
+    "record_count": 7,
+    "column_count": 13,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "Third TSA 2015-16 to 2023-24 P",
+    "format_type": "financial_year_range",
+    "source_table": "Table 7.4.1",
+    "source_title": "India Tourism Data Compendium 2025, Ministry of Tourism, Government of India",
+    "source_note": "R = Revised; P = Provisional. Values in INR crore unless field specifies share or multiplier.",
+    "measurement_unit": "INR Crore",
+    "verification_status": "Requires Cross-Validation against original publication",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:17Z"
+  }
+}

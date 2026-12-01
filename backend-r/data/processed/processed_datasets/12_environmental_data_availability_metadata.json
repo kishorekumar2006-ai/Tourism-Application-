@@ -1,0 +1,27 @@
+{
+  "dataset_name": "12_environmental_data_availability.csv",
+  "file_size_bytes": 1004,
+  "records": 4,
+  "columns": ["indicator", "unit", "status", "next_step", "do_not"],
+  "data_types": ["character", "character", "character", "character", "character"],
+  "column_mappings": ["sustainability_indicator_code", "standard_measurement_unit", "compendium_data_availability_status", "methodological_requirement"],
+  "validation": {
+    "filename": "12_environmental_data_availability.csv",
+    "validation_status": "valid",
+    "record_count": 4,
+    "column_count": 5,
+    "missing_values_count": 0,
+    "duplicate_count": 0,
+    "temporal_coverage": "N/A",
+    "format_type": "non_temporal",
+    "source_table": "Unspecified",
+    "source_title": "India Tourism Data Compendium 2025",
+    "source_note": "",
+    "measurement_unit": "Indicator Availability Matrix",
+    "verification_status": "Structural Metadata (Availability Matrix)",
+    "errors": [],
+    "warnings": [],
+    "notes": [],
+    "validated_at": "2026-11-19T12:51:17Z"
+  }
+}

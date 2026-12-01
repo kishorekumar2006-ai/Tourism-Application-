@@ -1,0 +1,40 @@
+# Environment & Credentials
+.env
+.env.local
+.env.*.local
+.Renviron
+backend-r/.Renviron
+backend-r/*.Renviron
+
+# Dependencies
+node_modules/
+backend-r/.Rproj.user/
+
+# Production Build & TypeScript Cache
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+
+# R Runtime Artifacts
+.Rhistory
+.RData
+.Ruserdata
+backend-r/.Rhistory
+backend-r/.RData
+
+# Temporary Development, Diagnostic & Test Scratch Files
+scratch/
+test_frontend_api_integration.mjs
+playwright-report/
+test-results/
+*.tmp
+
+# Logs & OS Artifacts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
